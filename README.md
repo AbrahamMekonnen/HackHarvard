@@ -1,89 +1,58 @@
-# FootPrint Mayhem 🌍
+# FootPrint Mayhem
 
-🏆 **Winner of "Best Use of Defang" at HackHarvard 2024**  
+**Winner of "Best Use of Defang" at HackHarvard 2024**
 
-FootPrint Mayhem is a gamified web platform that makes fighting climate change fun and addictive. By turning eco-friendly actions into engaging challenges, we're making sustainability accessible and enjoyable for everyone.
+FootPrint Mayhem turns cutting your carbon footprint into a game. You log what you did today, learn through quizzes, and compete with others for points. We designed and built it in 36 hours.
 
----
+## Features
 
-## 🌟 Features
-- **Daily Carbon Tracking**: Monitor your environmental impact with an intuitive dashboard  
-- **Streak System**: Maintain daily streaks of eco-friendly actions  
-- **Points & Rewards**: Earn points for sustainable choices  
-- **Competitive Leaderboard**: Compare your progress with other users  
-- **Interactive Quizzes**: Learn about sustainability while having fun  
+- **Dashboard** to follow your daily footprint
+- **Streaks** for staying at it day after day
+- **Points and badges** for sustainable choices
+- **Leaderboard** of the top players
+- **Quizzes** in several levels, to learn about sustainability
 
----
+## Built with
 
-## 🛠️ Built With
-- **React.js** – Frontend Framework  
-- **Firebase** – Authentication & Database  
-- **Express** – Backend Server  
-- **Tailwind CSS** – Styling  
-- **Git** – Version Control  
+| | |
+|---|---|
+| Front end | React, Vite, Tailwind CSS |
+| Back end | Node.js, Express |
+| Sign-in and data | Firebase Authentication, Cloud Firestore |
+| Deployment | Docker, [Defang](https://defang.io) |
 
----
+## Run it locally
 
-## 🚀 Getting Started
+You need Node.js 18 or newer.
 
-### Prerequisites
-- **Node.js**  
-- **npm**  
-- **Firebase account**  
+**Front end**
 
-### Installation
+```bash
+git clone https://github.com/AbrahamMekonnen/HackHarvard.git
+cd HackHarvard/FrontEnd
+npm install
+npm run dev        # http://localhost:5173
+```
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/yourusername/footprint-mayhem.git
+**Back end**
 
+The back end needs access to a Firebase project. In the Firebase console, open Project settings > Service accounts, create a private key, and save it as `BackEnd/firebasePK.json`. Never commit that file.
 
-2. **Install dependencies**
-   ```bash
-   cd footprint-mayhem
-   npm install
+```bash
+cd BackEnd
+npm install
+node server.js     # http://localhost:3000
+```
 
-3. **Set up environment variables**
-   ```bash
-   cp .env.example .env
-   # Add your Firebase configuration
+To use your own Firebase project, also change the settings in `FrontEnd/src/firebase.js` and the `projectId` in `BackEnd/server.js`.
 
-4. **Start the development server**
-   ```bash
-   npm run dev
-## 👥 Team  
-- Jonnathan Saavedra  
-- Mohammed Zian Hassan  
-- Fezan Ahmed  
+## Team
 
-## 🏆 Achievements  
-- Won **"Best Use of Defang"** prize at HackHarvard 2024  
-- Developed in **36 hours** during an intensive hackathon  
-- Successfully implemented gamification elements for environmental awareness  
+- Jonnathan Saavedra
+- Mohammed Zian Hassan
+- Fezan Ahmed
+- Abraham Mekonnen
 
-## 🔜 Future Plans  
-- Detailed tracking of various eco-friendly actions  
-- Social features for challenging friends  
-- Integration with real-world rewards  
-- Mobile app development  
-- Expanded quiz database  
+This is a fork of the [team repository](https://github.com/Jshot117/HackHarvard).
 
-## 🤝 Contributing  
-We welcome contributions to **FootPrint Mayhem!** Please feel free to submit issues and pull requests.
-
-1. **Fork the repository**  
-2. **Create your feature branch:**  
-   ```bash
-   git checkout -b feature/AmazingFeature
-3. **Commit your changes**
-   ```bash
-   git commit -m 'Add some AmazingFeature'
-4. **Push to the branch**
-   ```bash
-   git push origin feature/AmazingFeature
-5. **Open a Pull Request**
-   
-## 🙏 Acknowledgments  
-- **HackHarvard 2024** organizers and mentors  
-- **Defang** team for their support  
-- All contributors and testers  
+Thank you to the HackHarvard organizers and mentors, and to the Defang team.
